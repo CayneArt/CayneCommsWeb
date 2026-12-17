@@ -155,7 +155,7 @@ function initPayPalButton(buttonContainerId, formSelector, getOrderData) {
                 formData.append('Payer_Email', details.payer.email_address);
                 formData.append('Paid_Amount', details.purchase_units[0].amount.value);
 
-                fetch('https://formsubmit.co/cayne.art@gmail.com', {
+                fetch('https://formsubmit.co/1ec75d178b7d8321ea59e4e36a9ca07a', {
                     method: 'POST',
                     body: formData,
                     headers: {
