@@ -57,7 +57,7 @@ function submitReview() {
 
 
 const prices = {
-    "animeProfile-icon/head-lineart": "20.00",
+    "animeProfile-icon/head-lineart": "150.00",
     "animeProfile-icon/head-rendered": "250.00",
     "animeProfile-halfBody-lineart": "200.00",
     "animeProfile-halfBody-rendered": "300.00",
