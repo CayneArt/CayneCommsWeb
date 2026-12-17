@@ -76,7 +76,7 @@
                 </section>
             </div>
 
-            <div id="comms-option2" style="display: none;">
+            <div id="comms-option2" style="display: block;">
                 <section class="commission-form">
                     <h2>Digital Art</h2> <br>
                     <form id="comms-form1" enctype="multipart/form-data">
@@ -93,7 +93,7 @@
                         <h3>Character name<span style="color: red;"> *</span></h3>
                         <input type="text" name="character" placeholder="Character name" required>
                         <h3>References<span style="color: red;"> *</span></h3>
-                        <p>Up to 4 MB only</p>
+                        <p>Up to 4 MB only</p> <br>
                         <div class="ref">
                             <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref1"><img class="image-preview" src="" alt="User's uploaded image"></label>
                             <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref2"><img class="image-preview" src="" alt="User's uploaded image"></label>
@@ -112,27 +112,27 @@
                                             <td>Name</td>
                                             <td>Size</td>
                                             <td>Type</td>
-                                            <td>Price</td>
+                                            <td>Price(Php)</td>
                                         </tr>
                                     </thead>
-                                    <tbody>
+                                    <tbody class="dropdown">
                                         <tr>
                                             <td>
-                                                <select id="name-select" name="digi-name" required>
+                                                <select id="name-select" class="select" name="digi-name" required>
                                                     <option value="ocArt">Original Character(OC) Art</option>
                                                     <option value="charArt">Character Art(game,anime,etc,)</option>
                                                     <option value="animeProfile">Anime Profile pics</option>
                                                 </select>
                                             </td>
                                             <td>
-                                                <select id="size-select" name="digi-size" required>
+                                                <select id="size-select" class="select" name="digi-size" required>
                                                     <option value="icon/head">Bust</option>
                                                     <option value="halfBody">Half Body</option>
                                                     <option value="fullBody">Full Body</option>
                                                 </select>
                                             </td>
                                             <td>
-                                                <select id="type-select" name="digi-type" required>
+                                                <select id="type-select" class="select" name="digi-type" required>
                                                     <option value="lineart">Line Art</option>
                                                     <option value="rendered">Rendered</option>
                                                 </select>
@@ -181,7 +181,7 @@
                         <h3>Cut model(Rigging-ready) (optional)</h3>
                         <input type="file" name="vtuber-rigging-ready">
                         <h3>References<span style="color: red;"> *</span></h3>
-                        <p>Up to 4 MB only</p>
+                        <p>Up to 4 MB only</p> <br>
                         <div class="ref">
                             <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref1"><img class="image-preview" src="" alt="User's uploaded image"></label>
                             <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref2"><img class="image-preview" src="" alt="User's uploaded image"></label>
@@ -197,18 +197,18 @@
                                         <tr>
                                             <td>Name</td>
                                             <td>Type</td>
-                                            <td>Price</td>
+                                            <td>Price(Php)</td>
                                         </tr>
                                     </thead>
-                                    <tbody>
+                                    <tbody class="dropdown">
                                         <tr>
                                             <td>
-                                                <select id="vname-select" name="digi-name" required>
+                                                <select id="vname-select" class="select" name="digi-name" required>
                                                     <option value="2dVtuberModel" readonly>2D VTuber Model</option>
                                                 </select>
                                             </td>
                                             <td>
-                                                <select id="vsize-select" name="digi-type" required>
+                                                <select id="vsize-select" class="select" name="digi-type" required>
                                                     <option value="fullBody">Full-body</option>
                                                     <option value="halfBody">Half-body</option>
                                                 </select>

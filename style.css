@@ -27,6 +27,7 @@ body {
 
 .menu {
     padding: 5px auto;
+    z-index: 500;
 }
 
 nav {
@@ -488,7 +489,7 @@ form button:hover {
 .commission-form {
     max-width: 100%;
     margin: 20px 20px;
-    background-color: #ffdead;
+    background-color: #adecff;
     padding: 20px;
     border-radius: 24px;
     color: #1a1a1a;
@@ -526,15 +527,17 @@ form button:hover {
 }
 
 fieldset {
+    display: flex;
     min-width: 0;
     margin-top: 10px;
     padding: 0 10px;
     white-space: nowrap;
-    overflow-x: scroll;
+    overflow-x: auto;
     width: 100%;
     max-width: 100%;
     padding-bottom: 15px;
     border: 2px solid  #696969;
+    scroll-behavior: smooth;
 }
 
 .digi-order {
@@ -604,12 +607,31 @@ fieldset {
     color: rgb(37, 37, 37);
 }
 
+.dropdown {
+    position: relative;
+}
+
+.dropdown::after {
+    position: absolute;
+}
+
+.select {
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
 .communication-time {
     display: flex;
 }
 
+textarea {
+    resize: none;
+}
+
 .paypal-button {
-    background-color: #d1834f;
+    background-color: #4f7dd1;
     padding: 20px 300px;
     border-radius: 12px;
     justify-content: center;

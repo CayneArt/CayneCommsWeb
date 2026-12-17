@@ -57,26 +57,26 @@ function submitReview() {
 
 
 const prices = {
-    "animeProfile-icon/head-lineart": "120.00",
-    "animeProfile-icon/head-rendered": "150.00",
+    "animeProfile-icon/head-lineart": "20.00",
+    "animeProfile-icon/head-rendered": "250.00",
     "animeProfile-halfBody-lineart": "200.00",
-    "animeProfile-halfBody-rendered": "250.00",
+    "animeProfile-halfBody-rendered": "300.00",
     "animeProfile-fullBody-lineart": "300.00",
-    "animeProfile-fullBody-rendered": "350.00",
+    "animeProfile-fullBody-rendered": "400.00",
 
     "ocArt-icon/head-lineart": "400.00",
-    "ocArt-icon/head-rendered": "460.00",
+    "ocArt-icon/head-rendered": "560.00",
     "ocArt-halfBody-lineart": "700.00",
-    "ocArt-halfBody-rendered": "760.00",
+    "ocArt-halfBody-rendered": "860.00",
     "ocArt-fullBody-lineart": "900.00",
-    "ocArt-fullBody-rendered": "1000.00",
+    "ocArt-fullBody-rendered": "1200.00",
 
     "charArt-icon/head-lineart": "400.00",
-    "charArt-icon/head-rendered": "460.00",
+    "charArt-icon/head-rendered": "560.00",
     "charArt-halfBody-lineart": "700.00",
-    "charArt-halfBody-rendered": "760.00",
+    "charArt-halfBody-rendered": "860.00",
     "charArt-fullBody-lineart": "900.00",
-    "charArt-fullBody-rendered": "1000.00",
+    "charArt-fullBody-rendered": "1200.00",
 };
 
 
