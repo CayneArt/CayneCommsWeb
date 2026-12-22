@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title> Cayne - Commission </title>
+        <link rel="icon" type="image/png" href="images/Cayne.png">
+
+        <link rel="stylesheet" href="style.css">
+    </head> 
+    <body>
+        <div id="header">
+            <div class="menu">
+                <nav>
+                    <a href="index.html"><img src="images/Cayne.png" alt="logo" class="back"></a>
+                </nav>
+                <div class="commission">
+                    <h1>Commission</h1>
+                    <p>So, you're thinking of commissioning someone for an artwork...?</p><br>
+                    <p>Be sure to read this wall of TOS first</p>
+                </div>
+            </div>
+        </div>
+
+        <main id="surprise">
+            <section class="draw">
+                <h2>Terms of Service</h2> <br>
+                <h3>Digital Art</h3>
+                <ul>
+                    <p>Rules:</p>
+                    <li>Provide references.</li>
+                    <li>No commercial use.</li>
+                    <li>Maximum revisions of 2 rounds (one during the sketch phase, and one during the flat color phase).</li>
+                    <li>Please let me know what time you're usually online so I can show the updates then.</li>
+                    <p>Workflow & Delivery:</p>
+                    <li>Progress updates will be sent during the time of your choice.</li>
+                    <li>Completed artworks will be sent via Email (high-resolution file/Google Drive link).</li>
+                    <li>Turnaround Time: 3 - 7 days</li>
+                    <p>Additions:</p>
+                    <li> + ₱150.00 for complex backgrounds (provide description/references(s)).</li>
+                </ul> <br> <br>
+                <h3>VTuber Model</h3>
+                <ul>
+                    <p>Rules:</p>
+                    <li>Provide references (I'm not good with character design yet).</li>
+                    <li>You can provide a cut VTuber base and I'll do the rigging (payment will be lower).</li>
+                    <li>2 revision rounds in drawing phase.</li>
+                    <p>Workflow & Delivery:</p>
+                    <li>Completed VTuber model will be sent via Google Drive (.zip file).</li>
+                    <li>Turnaround Time: One and a half (1 1/2) month.</li>
+                    <p>Schedule:</p>
+                    <li style="list-style-type: square;">1st and 2nd week (Drawing)</li>
+                    <li style="list-style-type: square;">3rd to 6th week (Rigging then sending)</li>
+                    <p>Progress Updates:</p>
+                    <li>Drawing phase: Every other day at the time of your choice.</li>
+                    <li>Rigging phase: Weekly at the time you specified</li>
+                    <p>Additions:</p>
+                    <li>No toggles (I don't know how to add them yet).</li>
+                </ul>
+            </section>
+
+            <form class="questions">
+                <h2 class="question">Still going to make a commission?</h2> <br>
+                <label><input onchange="toggleComms()" type="radio" name="question" value="yes"> <p class="option">Yes</p></label>
+                <label><input onchange="toggleComms()" type="radio" name="question" value="no"> <p class="option">No</p></label>
+            </form>
+            
+            <div id="comms-option1" style="display: none;">
+                <section class="travel" >
+                    <h5>Thank you for visiting this website. I had a lot of fun making this.</h5>
+                </section>
+            </div>
+
+            <div id="comms-option2" style="display: none;">
+                <section class="commission-form">
+                    <h2>Digital Art</h2> <br>
+                    <form id="comms-form1" enctype="multipart/form-data">
+                        <input type="hidden" name="CAYNE.ART" value="Comms-Digital Art">
+                        <label>
+                            <h3>Username<span style="color: red;"> *</span></h3>
+                            <input type="text" name="username" placeholder="Your username" required>
+                        </label>
+                        <label>
+                            <h3>Email<span style="color: red;"> *</span></h3>
+                            <p>This'll be our main communication channel(unless requested to be changed), and I'll send the final artwork here</p>
+                            <input type="email" name="email" placeholder="Email address" required>
+                        </label>
+                        <h3>Character name<span style="color: red;"> *</span></h3>
+                        <input type="text" name="character" placeholder="Character name" required>
+                        <h3>References<span style="color: red;"> *</span></h3>
+                        <p>Up to 4 MB only</p> <br>
+                        <div class="ref">
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref1"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref2"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref3"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <!--<label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref4"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref5"><img class="image-preview" src="" alt="User's uploaded image"></label>-->
+                        </div>
+                        <h3>Pose(optional)</h3>
+                        <textarea type="" name="pose" placeholder="Describe/Upload an image above(specify which image to reference for the pose)"></textarea>
+                        <label class="order">
+                            <fieldset>
+                                <legend><h3>Order<span style="color: red;"> *</span></h3></legend>
+                                <table class="digi-order">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                            <td>Size</td>
+                                            <td>Type</td>
+                                            <td>Price(Php)</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="dropdown">
+                                        <tr>
+                                            <td>
+                                                <select id="name-select" class="select" name="digi-name" required>
+                                                    <option value="ocArt">Original Character(OC) Art</option>
+                                                    <option value="charArt">Character Art(game,anime,etc,)</option>
+                                                    <option value="animeProfile">Anime Profile pics</option>
+                                                </select>
+                                            </td>
+                                            <td>
+                                                <select id="size-select" class="select" name="digi-size" required>
+                                                    <option value="icon/head">Bust</option>
+                                                    <option value="halfBody">Half Body</option>
+                                                    <option value="fullBody">Full Body</option>
+                                                </select>
+                                            </td>
+                                            <td>
+                                                <select id="type-select" class="select" name="digi-type" required>
+                                                    <option value="lineart">Line Art</option>
+                                                    <option value="rendered">Rendered</option>
+                                                </select>
+                                            </td>
+                                            <td class="price" id="price-display">₱400.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </fieldset>
+                        </label> <br>
+                        <label >
+                            <h3>Update Time<span style="color: red;"> *</span></h3>
+                            <p>Time you're usually online</p> <br>
+                            <div class="communication-time">
+                                <h4>Start</h4>
+                                <input type="time" name="comm-time-start" required>
+                                <h4>End</h4>
+                                <input type="time" name="comm-time-end" required>
+                            </div>
+                        </label>
+                        <h3>Additional message(optional)</h3>
+                        <textarea type="" name="message" placeholder="Write anything"></textarea>
+                        <!--<h3>Upfront Payment</h3>
+                        <label><input type="radio" name="payment-price" value="50%" checked> <p class="option">50%</p></label>
+                        <label><input type="radio" name="payment-price" value="100%"> <p class="option">100%</p></label>-->
+                        <!--<button type="submit">Send</button>--> <br>
+                        <h3>Payment</h3>
+                        <div class="paypal-button" id="paypal-button-form1"></div>
+                    </form>
+                </section>
+
+                <p style="display: flex;">or</p>
+
+                <section class="commission-form">
+                    <h2>VTuber Model</h2> <br>
+                    <form id="comms-form2" enctype="multipart/form-data">
+                        <input type="hidden" name="CAYNE.ART" value="Comms-VTuber">
+                        <label>
+                            <h3>Username<span style="color: red;"> *</span></h3>
+                            <input type="text" name="username" placeholder="Your username" required>
+                        </label>
+                        <label>
+                            <h3>Email<span style="color: red;"> *</span></h3>
+                            <p>This'll be our main communication channel(unless requested to be change), and I'll send the final artwork here</p>
+                            <input type="email" name="email" placeholder="Email address" required>
+                        </label>
+                        <h3>Character name</h3>
+                        <input type="text" name="character" placeholder="Character name">
+                        <h3>Cut model(Rigging-ready) (optional)</h3>
+                        <input type="file" name="vtuber-rigging-ready">
+                        <h3>References<span style="color: red;"> *</span></h3>
+                        <p>Up to 4 MB only</p> <br>
+                        <div class="ref">
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref1"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref2"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref3"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <!--<label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref4"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                            <label class="upload"><input type="file" class="image-input" accept="image/*" name="comms-ref5"><img class="image-preview" src="" alt="User's uploaded image"></label>-->
+                        </div>
+                        <label class="order">
+                            <fieldset>
+                                <legend><h3>Order<span style="color: red;"> *</span></h3></legend>
+                                <table class="vtuber-order">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                            <td>Type</td>
+                                            <td>Price(Php)</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="dropdown">
+                                        <tr>
+                                            <td>
+                                                <select id="vname-select" class="select" name="digi-name" required>
+                                                    <option value="2dVtuberModel" readonly>2D VTuber Model</option>
+                                                </select>
+                                            </td>
+                                            <td>
+                                                <select id="vsize-select" class="select" name="digi-type" required>
+                                                    <option value="fullBody">Full-body</option>
+                                                    <option value="halfBody">Half-body</option>
+                                                </select>
+                                            </td>
+                                            <td class="price" id="vprice-display">₱3000.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </fieldset>
+                        </label> <br>
+                        <label >
+                            <h3>Update Time<span style="color: red;"> *</span></h3>
+                            <p>Time you're usually online</p> <br>
+                            <div class="communication-time">
+                                <h4>Start</h4>
+                                <input type="time" name="comm-time-start" required>
+                                <h4>End</h4>
+                                <input type="time" name="comm-time-end" required>
+                            </div>
+                        </label>
+                        <h3>Additional message(optional)</h3>
+                        <textarea type="" name="message" placeholder="Write anything (Lore, things I need to prioritize, etc.)"></textarea>
+                        <!--<button type="submit">Send</button>--> <br>
+                        <!--<h3>Upfront Payment</h3>
+                        <p>30%</p>-->
+                        <h3>Payment</h3>
+                        <div class="paypal-button" id="paypal-button-form2"></div>
+                    </form>
+                </section>
+            </div>
+
+        </main>
+
+        <div>
+            <footer> © 2026 Cayne. All Rights Reserved. </footer>
+        </div>
+
+        
+        <script src="https://www.paypal.com/sdk/js?client-id=BAAA_GOos2pbUyHbMxg1xl433J5wMp_cAECPKduk5xcZ2DpS0fzkEgsuuvEPzU3ciVujJlqUIugs5bLV1g&currency=PHP"></script>
+        <script src="main.js"></script>
+    </body>
+</html>

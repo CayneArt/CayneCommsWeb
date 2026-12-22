@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title> Cayne - Surprise </title>
+        <link rel="icon" type="image/png" href="images/Cayne.png">
+
+        <link rel="stylesheet" href="style.css">
+    </head> 
+    <body>
+        <div id="header">
+            <div class="menu">
+                <nav>
+                    <a href="index.html"><img src="images/Cayne.png" alt="logo" class="back"></a>
+                </nav>
+                <div class="hello">
+                    <!--<img src="images/Cayne.png">-->
+                    <h1>Hello? <!--<img src="images/arrow.gif" alt="">--> </h1>
+                    <p>You are not supposed to be here...</p><br>
+                    <p>I suppose you also don't know how you got here, huh?</p><br>
+                    <p>I didn't thought anyone would see this page<p><br>
+                    <p>I have a surprise for a curious cat like yourself...</p><br>
+                    <p>Scroll down</p>
+                </div>
+            </div>
+        </div>
+
+        <main id="surprise">
+        <section class="draw">
+            <h2>Free Drawing Request</h2> <br>
+            <form action="https://formsubmit.co/1ec75d178b7d8321ea59e4e36a9ca07a" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="CAYNE.ART" value="Surprise-Free Art">
+                <h3>Username<span style="color: red;"> *</span></h3>
+                <input type="text" name="username" placeholder="To identify yours from others" required> 
+                <h3>Character name<span style="color: red;"> *</span></h3>
+                <input type="text" name="character" placeholder="Character name" required>
+                <h3>Reference(s)</h3>
+                <div class="ref">
+                    <label class="upload"><input type="file" class="image-input" accept="image/*" name="reference1"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                    <label class="upload"><input type="file" class="image-input" accept="image/*" name="reference2"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                    <label class="upload"><input type="file" class="image-input" accept="image/*" name="reference3"><img class="image-preview" src="" alt="User's uploaded image"></label>
+                </div>
+                <h3>Pose</h3>
+                <input type="text" class="pose" name="pose" placeholder="Describe/Add image above">
+                <h3>Additional message</h3>
+                <textarea type="" name="message" placeholder="Write anything"></textarea>
+                <h3>Email</h3>
+                <div class="sendwork">
+                    <label><input onchange="toggleInput()" type="radio" name="email(yes)" value="sendToEmail"><p>Send to my email</p></label>
+                    <label><input id="main-choice" onchange="toggleInput()" type="radio" name="email(yes)" value="no"><p>Just post it</p></label>
+                    <div id="condition" style="display: none;"><input type="email" name="email" placeholder="Email address"><p>A reminder: I'll still be posting the result online, follow my socials to see how others think about it</p></div>
+                </div><br>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <section class="reminder">
+            <img src="images/Caynepfp.png" class="pfp">
+            <h4 class="warn">I can only work on these if I have free time. If you have an artwork that you want to be done <span style="font-style: oblique; font-weight: 900;">ASAP</span> you can commission me through <a href="commission.html">here</a>.</h4>
+        </section>
+
+        <section class="socials">
+            <h2>You can follow my socials</h2>
+            <div class="art-links">
+                <a href="http://web.facebook.com/share/1AQzRZ5q5c/" target="_blank" rel="noopener noreferrer">
+                    <button><img src="images/facebook.png" alt="Facebook icon"><span style="color: rgb(90, 90, 247);">Visit Facebook</span></button>
+                </a>
+                <a href="http://youtube.com/@Cayne-x1y" target="_blank" rel="noopener noreferrer">
+                    <button><img src="images/youtube.png" alt="YouTube icon"><span style="color: rgb(185, 39, 39);">Visit YouTube</span></button>
+                </a>
+            </div>
+        </section>
+        </main>
+        <section class="travel">
+            <h4>To go back to the home page...</h4><br>
+            <h5><u>Hint</u></h5> 
+            <h6 style="text-align: center;">She's looking at you right now, curiously</h6>
+        </section>
+        
+
+        <div>
+            <footer> © 2026 Cayne. All Rights Reserved. </footer>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
