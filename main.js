@@ -64,6 +64,20 @@ const prices = {
     "animeProfile-fullBody-lineart": "300.00",
     "animeProfile-fullBody-rendered": "400.00",
 
+    "chibi-icon/head-lineart": "150.00",
+    "chibi-icon/head-rendered": "250.00",
+    "chibi-halfBody-lineart": "200.00",
+    "chibi-halfBody-rendered": "300.00",
+    "chibi-fullBody-lineart": "300.00",
+    "chibi-fullBody-rendered": "400.00",
+
+    "sticker3-icon/head-lineart": "150.00",
+    "sticker3-icon/head-rendered": "250.00",
+    "sticker3-halfBody-lineart": "200.00",
+    "sticker3-halfBody-rendered": "300.00",
+    "sticker3-fullBody-lineart": "300.00",
+    "sticker3-fullBody-rendered": "400.00",
+
     "ocArt-icon/head-lineart": "400.00",
     "ocArt-icon/head-rendered": "560.00",
     "ocArt-halfBody-lineart": "700.00",
